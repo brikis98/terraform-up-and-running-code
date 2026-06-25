@@ -13,12 +13,12 @@ provider "aws" {
   region = "us-east-2"
 }
 
-resource "aws_instance" "example" {
-  ami           = "ami-0fb653ca2d3203ac1"
+resource "aws_instance" "SS-OUROB001" {
+  ami           = "ami-0ae452a0c234d1923"
   instance_type = "t2.micro"
 
   tags = {
-    Name = "terraform-example"
+    Name = "OURO_SingleServer"
   }
 }
 
