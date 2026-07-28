@@ -6,7 +6,7 @@ class WebServer < WEBrick::HTTPServlet::AbstractServlet
     when "/"
       response.status = 200
       response['Content-Type'] = 'text/plain'
-      response.body = 'Hello, World'
+      response.body = 'Hello, World v2'
     when "/api"
       response.status = 201
       response['Content-Type'] = 'application/json'
