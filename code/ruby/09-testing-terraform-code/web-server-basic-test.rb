@@ -8,7 +8,7 @@ class TestWebServer < Test::Unit::TestCase
     do_integration_test('/', lambda { |response|
       assert_equal(200, response.code.to_i)
       assert_equal('text/plain', response['Content-Type'])
-      assert_equal('Hello, World', response.body)
+      assert_equal('Hello, World v2', response.body)
     })
   end
 
